@@ -8,7 +8,7 @@ path must be absolute.
 
 import os
 
-ENTRY = "By 2027, Bitcoin will top $250,000, and your grandmother will ask why you sold at $90,000."
+ENTRY = "By 2027, Bitcoin tops $250,000, and your grandmother asks why you sold at $90,000."
 
 OUTPUT_PATH = "/output/entry.txt"
 
